@@ -1,8 +1,8 @@
 ## Commands
-* help - Prints a list of commands or information about a command
-* pull - Automatically pull from the remote repository
-* push - Automatically push to the remote repository
-* start - Create a local repository linked to a specified URL
+* [help](https://github.com/Botahamec/elp/wiki/Command-Reference/_edit#elp-help) - Prints a list of commands or information about a command
+* [pull](https://github.com/Botahamec/elp/wiki/Command-Reference/_edit#elp-pull) - Automatically pull from the remote repository
+* [push](https://github.com/Botahamec/elp/wiki/Command-Reference/_edit#elp-push) - Automatically push to the remote repository
+* [start](https://github.com/Botahamec/elp/wiki/Command-Reference/_edit#elp-start) - Create a local repository linked to a specified URL
 
 ### Elp Flags
 `elp -V` or `elp --version`
