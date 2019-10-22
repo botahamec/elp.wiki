@@ -27,7 +27,7 @@ And that's all there is to it!
 
 Oh noes! You found a bug. You now need to change the repo in order to fix it. You've made the changes locally, but now you need to upload them to GitHub. What do you do?
 ```bash
-elp push "Fixed bug" -m "The -n option wasn't working because I was using the wrong variable. Oopsies.
+elp push "Fixed bug" -m "The -n option wasn't working because I was using the wrong variable. Oopsies."
 ```
 Great! Now the bug is fixed.
 
